@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T00:16:15.317179+00:00",
+  "generated_at": "2026-12-22T13:45:12.834103+00:00",
   "signals": [
     {
       "symbol": "^NDX",
@@ -9,7 +9,7 @@
       "stufe": 1,
       "rsi_value": 56.580802178237214,
       "rsi_threshold": 30.0,
-      "price": 27897.916015625,
+      "price": 27897.919921875,
       "tranche_pct_range": [
         10.0,
         20.0
