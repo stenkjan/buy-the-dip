@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T13:45:12.834103+00:00",
+  "generated_at": "2026-12-22T22:52:10.721557+00:00",
   "signals": [
     {
       "symbol": "^NDX",
-      "timestamp": "2026-12-21T05:00:00+00:00",
+      "timestamp": "2026-12-22T05:00:00+00:00",
       "triggered": false,
-      "stufe": 1,
-      "rsi_value": 56.580802178237214,
-      "rsi_threshold": 30.0,
-      "price": 27897.919921875,
+      "stufe": 2,
+      "rsi_value": 53.25658767983587,
+      "rsi_threshold": 30.5,
+      "price": 27528.255859375,
       "tranche_pct_range": [
-        10.0,
-        20.0
+        20.0,
+        40.0
       ],
       "extras": {
         "macro_reclaim": false
@@ -20,15 +20,15 @@
     },
     {
       "symbol": "^GSPC",
-      "timestamp": "2026-12-21T05:00:00+00:00",
+      "timestamp": "2026-12-22T05:00:00+00:00",
       "triggered": false,
-      "stufe": 1,
-      "rsi_value": 53.777846956647714,
-      "rsi_threshold": 30.0,
-      "price": 7349.16015625,
+      "stufe": 2,
+      "rsi_value": 52.41067204094235,
+      "rsi_threshold": 30.5,
+      "price": 7318.06982421875,
       "tranche_pct_range": [
-        10.0,
-        20.0
+        20.0,
+        40.0
       ],
       "extras": {
         "macro_reclaim": false
